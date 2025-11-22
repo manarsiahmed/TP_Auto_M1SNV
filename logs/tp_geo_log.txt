@@ -1,0 +1,39 @@
+[2025-11-22 08:29:44] 🔽 Downloading dataset GSE11121 from NCBI GEO...
+[2025-11-22 08:31:21] ✅ Download complete.
+[2025-11-22 08:31:21] Study title: The humoral immune system has a key prognostic impact in node-negative breast cancer
+[2025-11-22 08:31:21] Number of samples: 200
+[2025-11-22 08:31:21] 📊 Extracting and merging expression data...
+[2025-11-22 08:31:22] ✅ Merge successful: 22283 genes, 200 samples.
+[2025-11-22 08:31:22] 📈 Calculating descriptive statistics...
+[2025-11-22 08:31:22] ✅ Statistics saved in results/summary_stats.txt
+[2025-11-22 08:31:23] 📊 Histogram saved in results/hist_expression.png
+[2025-11-22 08:31:23] 🧠 Generating a heatmap with clustering...
+[2025-11-22 08:31:24] 🔥 Heatmap saved in results/heatmap_clustering.png
+[2025-11-22 08:31:29] ✅ Data exported to results/expression_cleaned.csv
+[2025-11-22 08:31:29] 🎉 TP executed successfully! Check the results/ folder.
+[2025-11-22 08:36:55] 🔽 Downloading dataset GSE11121 from NCBI GEO...
+[2025-11-22 08:37:12] ✅ Download complete.
+[2025-11-22 08:37:12] Study title: The humoral immune system has a key prognostic impact in node-negative breast cancer
+[2025-11-22 08:37:12] Number of samples: 200
+[2025-11-22 08:37:12] 📊 Extracting and merging expression data...
+[2025-11-22 08:37:13] ✅ Merge successful: 22283 genes, 200 samples.
+[2025-11-22 08:37:13] 📈 Calculating descriptive statistics...
+[2025-11-22 08:37:13] ✅ Statistics saved in results/summary_stats.txt
+[2025-11-22 08:37:14] 📊 Histogram saved in results/hist_expression.png
+[2025-11-22 08:37:14] 🧠 Generating a heatmap with clustering...
+[2025-11-22 08:37:15] 🔥 Heatmap saved in results/heatmap_clustering.png
+[2025-11-22 08:37:20] ✅ Data exported to results/expression_cleaned.csv
+[2025-11-22 08:37:20] 🎉 TP executed successfully! Check the results/ folder.
+[2025-11-22 08:40:43] 🔽 Downloading dataset GSE11121 from NCBI GEO...
+[2025-11-22 08:40:59] ✅ Download complete.
+[2025-11-22 08:40:59] Study title: The humoral immune system has a key prognostic impact in node-negative breast cancer
+[2025-11-22 08:40:59] Number of samples: 200
+[2025-11-22 08:40:59] 📊 Extracting and merging expression data...
+[2025-11-22 08:41:01] ✅ Merge successful: 22283 genes, 200 samples.
+[2025-11-22 08:41:01] 📈 Calculating descriptive statistics...
+[2025-11-22 08:41:01] ✅ Statistics saved in results/summary_stats.txt
+[2025-11-22 08:41:02] 📊 Histogram saved in results/hist_expression.png
+[2025-11-22 08:41:02] 🧠 Generating a heatmap with clustering...
+[2025-11-22 08:41:03] 🔥 Heatmap saved in results/heatmap_clustering.png
+[2025-11-22 08:41:07] ✅ Data exported to results/expression_cleaned.csv
+[2025-11-22 08:41:07] 🎉 TP executed successfully! Check the results/ folder.
